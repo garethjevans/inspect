@@ -1,4 +1,4 @@
-FROM --platform=${BUILDPLATFORM} alpine:3.20.2
+FROM --platform=${BUILDPLATFORM} alpine:3.25.0
 
 ARG TARGETOS
 ARG TARGETARCH
